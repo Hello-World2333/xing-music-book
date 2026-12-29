@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 import fs from "fs";
-// const apiBase = "https://ipv4.linyun.host:62343/proxy/linyun/xwiki";
-const apiBase = "http://127.0.0.1:5178/api";
-// const bookId = 23;
-const bookId = 7;
+const apiBase = "https://ipv4.linyun.host:62343/proxy/linyun/xwiki";
+// const apiBase = "http://127.0.0.1:5178/api";
+const bookId = 23;
+// const bookId = 7;
 const token = process.env.XWIKI_TOKEN;
 if (!token) throw new Error("$XWIKI_TOKEN is gunmu");
 
