@@ -17,7 +17,7 @@ $util.rep=fn(w:word[] n:number {
 $util.autol=fn(text:word[] maxW:number=$WIDTH {
     value:word[]=[]
     i:=0
-    w:=0
+    w:=1
     while(fn({lt($i getLength($text))}) fn({
         char=$text[$i]
         $value[getLength($value)]=$char
@@ -25,7 +25,7 @@ $util.autol=fn(text:word[] maxW:number=$WIDTH {
         if(gt($w $maxW) fn({
             $value[getLength($value)]=line()
             $value[getLength($value)]=|
-            w=1
+            w=2
         }))
         i=add($i 1)
     }))
