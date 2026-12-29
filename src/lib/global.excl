@@ -28,6 +28,8 @@
 #define excl $glyphs.render("EXCL")
 #define 163music network de cloud music
 #define bilibili current current video
+#define github stupid person community
+#define git stupid person
 // 声音
 #define say ud(mouth change)
 #define sound lr(shake wave)
@@ -60,6 +62,7 @@
 #define networkspace oi(place ud(computer join) more)
 #define website lr(oi(place ud(computer join) more) 1)
 #define webpage lr(oi(place ud(computer join) more) 2)
+#define url ud(lr(oi(place ud(computer join) more) 1) position)
 // 语言
 #define terranlang lr(terran language)
 #define xinglang lr(person language)
