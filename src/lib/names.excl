@@ -1,0 +1,20 @@
+#include "global.excl"
+glyphs=require("glyphs.excl")
+
+names={
+    linyun=[forest de plants cloud]
+    MIMI=$glyphs.render("MIMI")
+    teto=[repeat sound de Fe head]
+    "金大洲"=[Au de big land]
+    "黄宣铭"=[yellow de talk strong recall]
+    "薛忠铭"=[grass de follower strong recall]
+    "方奎棠"=[square writer de tree]
+    "马毓芬"=[horse de fishfarming aroma]
+    "杨丞琳"=[tree de take emperor forest]
+    "林世龙"=[forest de world dragon]
+    "蔡志忠"=[grass de t(idea) follower]
+    "杨大纬"=[tree de big dimension]
+    Wonderful=[big good]
+}
+
+return($names)

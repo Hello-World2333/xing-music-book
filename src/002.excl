@@ -1,0 +1,71 @@
+#include "./lib/global.excl"
+util=require("lib/util.excl")
+glyphs=require("lib/glyphs.excl")
+names=require("lib/names.excl")
+
+$util.title([rain love])
+
+vanilla language : zhcn -
+story de creator : $names["Wonderful"] -
+demo sound de creator : $names["金大洲"] -
+sound de creator : $names["黄宣铭"] -
+creator : $names["薛忠铭"] -
+
+-
+
+weather in glass de outside -
+this mostlyequal you more change facechange ness -
+now weather be rain . rain and me sad -
+cannot see . me no want see -
+leave you . me leave while no create sound -
+no want see de tragedy -
+me de sad de water in me de heart -
+learn for surrender -
+listen rain de sound . from cannot listen to more listen -
+you de breath mostlyequal rain part enter me de love de inside -
+me want rain exist forever -
+let recall continue . let love ness into transparent -
+me love give me strength de rain love -
+glass de outside de rain part . from small to big amount -
+wet air in home mostlyequal store love you de hope ness -
+me want rain exist forever -
+rain love de secret . can exist forever -
+me believe me can see rainbow de beautiful -
+-
+cold cold de air -
+more big cannot do breath . me cannot do breath -
+1e4 rain part de distance -
+more strong . let love into disappear -
+leave you . me leave while no create sound -
+no want see de tragedy -
+me de sad de water in me de heart -
+learn for surrender -
+listen rain de sound . from cannot listen to more listen -
+you de breath mostlyequal rain part enter me de love de inside -
+me want rain exist forever -
+let recall continue . let love ness into transparent -
+me love give me strength de rain love -
+glass de outside de rain part . from small to big amount -
+wet air in home mostlyequal store love you de hope ness -
+me want rain exist forever -
+rain love de secret . can exist forever -
+me believe me can see rainbow de beautiful -
+wet air in home mostlyequal store love you de hope ness -
+me want rain exist forever -
+rain love de secret . can exist forever -
+me believe me can see rainbow de beautiful -
+
+-
+
+artist with use strong line musictool : $names["黄宣铭"] -
+artist with use small frequence de strong line musictool : - .
+    $names["方奎棠"] -
+connect de sound de creator : $names["马毓芬"] - .
+    and $names["薛忠铭"] -
+connect de sound de artist : $names["马毓芬"] - . 
+    and $names["杨丞琳"] -
+store sound de engineer : $names["林世龙"] and - . 
+    $names["蔡志忠"] -
+store sound de studio : push studio -
+connect de sound de engineer : $names["杨大纬"] -
+connect de sound de studio :$names["杨大纬"] studio

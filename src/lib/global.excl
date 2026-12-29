@@ -1,0 +1,94 @@
+// 语法糖
+#define - line()
+#define . |
+
+// 字定义
+#define shit lr(ud(person remain eq) solidness)
+#define jio lr(do fb(reverse))
+#define breath ud(nose action)
+#define aroma ud(or(ol(shrink(ud(det ness spaced)) 1 tiny) 1 tiny) ness) // 芳香性
+#define weather oi(sky function)
+#define secret lr(dark message)
+#define facechange ud(face change)
+#define scienceto lr(science to first)
+#define sciencefrom lr(science from first)
+// 标点
+#define : ou(symbol next)
+#define .. ou(symbol to)
+// AI
+#define deepseek big depth de explore de fish
+#define gpt talk create de before learn change de machine
+#define ai ud(creation think)
+// 专有名词
+#define xwiki $glyphs.render("XWIKI")
+#define xcl $glyphs.render("XCL")
+#define excl $glyphs.render("EXCL")
+#define 163music network de cloud music
+#define bilibili current current video
+// 声音
+#define say ud(mouth change)
+#define sound lr(shake wave)
+#define listen lr(over(head over(symbol flr(symbol))) wave)
+#define music lr(lr(shake wave) art)
+#define musictool lr(sound item)
+#define ahh lr(oi(mouth big tiny) wave)
+// 时间
+#define night lr(late ud(ht sun))
+// 代词
+#define thiss lr(this this)
+#define he lr(this male eq)
+#define she lr(this female eq)
+#define hev lr(this virgin eq)
+#define that flr(this)
+// 物品
+#define artobject lr(art object)
+// 卡牌
+#define terrancard lr(terran card)
+#define cardcolor our(symbol planet)
+// 齐人
+#define langterran lr(language terran)
+#define eyewater ud(eye water eq)
+// 计算机
+#define file ud(computer group)
+#define server lr(big computer)
+#define network ud(computer join)
+#define networkspace oi(place ud(computer join) more)
+#define website lr(oi(place ud(computer join) more) 1)
+#define webpage lr(oi(place ud(computer join) more) 2)
+// 语言
+#define terranlang lr(terran language)
+#define xinglang lr(person language)
+#define zhcn cn de simple language
+// 国家
+#define cn center land de country
+#define jp ud(sun ht) de country
+
+// 其他定义
+WIDTH:number=13
+
+for=fn(arr:Array<any>|string f:function {
+    i:=0
+    while(fn({lt($i getLength($arr))}) fn({
+        f($i)
+        i=add($i 1)
+    }))
+})
+
+fori=fn(mini:number maxi:number step:number f:function {
+    i:=$mini
+    while(fn({lt($i $maxi)}) fn({
+        f($i)
+        i=add($i $step)
+    }))
+})
+
+ov=fn(... {
+    v:word[]:=$@
+    if(gt(getLength($v) 1) fn({
+        w=$v[0]
+        del($v 0)
+        return(over($w ov(unpack($v))))
+    }) fn({
+        return($v[0])
+    }))
+})

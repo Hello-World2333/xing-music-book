@@ -1,0 +1,93 @@
+#include "./global.excl"
+glyphs={}
+
+sm=fn(w:word {
+    return(ud(| $w second))
+})
+
+uu=ou(notebookcursor ou(notebookcursor ou(notebookcursor
+    ou(notebookcursor ht less) less) less) less)
+nobj=od(ou(lr(1 1 tight) ou(notebookcursor ou(notebookcursor
+    ou(notebookcursor ht less) less) less) more) fud(ou(notebookcursor
+    ou(notebookcursor ou(notebookcursor ht less) less) less)) more)
+M=over(lr(our(1 dr) flr(our(1 dr))) ud(nesst notebookcursor first))
+
+$glyphs.glyphs={
+    a=sm(ov(no ud(| fud(symbol) second)))
+    b=ov(ud(| place second) lr(1 notebookcursor first))
+    c=sm(yes)
+    d=flr(ov(ud(| place second) lr(1 notebookcursor first)))
+    e=sm(fb(ov(no ud(| fud(symbol) second))))
+    f=our(ov(1 oi(| ht)) oul(| fud(ct)))
+    g=ov(reverse oi(| ht))
+    h=ov(sm(ov(fud(ct) fb(ct))) lr(1 notebookcursor first))
+    i=ou(sm(1) ud(1 | second))
+    j=ou(sm(lr(odl(1 ct) | first)) ud(1 | second))
+    k=ov(od(| flr(ud(dr ur tight)) more) lr(1 notebookcursor first))
+    l=ov(lr(1 notebookcursor first) fud($uu))
+    m=sm(ov(fud(ct) fb(ct) 1))
+    n=sm(ov(fud(ct) fb(ct)))
+    o=sm(place)
+    p=fud(ov(ud(| place second) lr(1 notebookcursor first)))
+    q=fb(ov(ud(| place second) lr(1 notebookcursor first)))
+    r=sm(fud(ct))
+    s=sm(ov(ud(fud(symbol) | first) ud(| flr(symbol) second) ht))
+    t=fud(our(ov(1 oi(| ht)) oul(| fud(ct))))
+    u=sm(ov(ct flr(ct)))
+    v=ness
+    w=sm(ov(ct flr(ct) 1))
+    x=sm(xx)
+    y=sm(ov(ud(ness | first) ud(| 1 second)))
+    z=sm(ov(eq ur))
+
+    A=ov(fb(ct) fud(ct) ht)
+    B=ov(object lr($uu | first)  lr(fb($uu) | first))
+    C=yes
+    D=ov($nobj lr($uu | first)  lr(fb($uu) | first))
+    E=ov(yes ht)
+    F=ov(fud(ct) ht)
+    G=odr(yes fb(ct))
+    H=amount
+    I=ov(toWord("eq") 1)
+    J=odl(1e1 flr(ct))
+    K=ov(flr(ud(dr ur tight)) lr(1 | first))
+    L=ct
+    M=$M
+    N=notaword
+    O=place
+    P=ov(ud(earth | first) lr(1 |))
+    Q=odr(oi(| place more) dr tiny)
+    R=odr(ov(ud(earth | first) lr(1 |)) dr)
+    S=ov(ud(fud(symbol) | first) ud(| flr(symbol) second) ht)
+    T=toWord(1e1)
+    U=ov(ct flr(ct))
+    V=ov(ud(| ness second)
+        lr(ud(1 notebookcursor eq)
+            lr(notebookcursor
+            ud(1 notebookcursor eq)) spaced))
+    W=fud($M)
+    X=xx
+    Y=ov(ud(ness | first) ud(| 1 second))
+    Z=ov(eq ur)
+}
+
+$glyphs.render=fn(text:string {
+    tmp:word[]:=[]
+    for($text fn(i:number {
+        char:=$text[$i]
+        if($glyphs.glyphs[$char] fn({
+            push($tmp $glyphs.glyphs[$char])
+        }) fn({
+            push($tmp notaword)
+            print("Warn" $char "is not found in glyphs")
+        }))
+    }))
+    return($tmp)
+})
+
+// for(getKeys($glyphs.glyphs) fn(i:number {
+//     ki:=getKeys($glyphs.glyphs)[$i]
+//     print($ki $glyphs.glyphs[$ki])
+// }))
+
+return($glyphs)

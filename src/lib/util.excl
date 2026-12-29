@@ -1,0 +1,60 @@
+#include "./global.excl"
+util={}
+
+$util.rep=fn(w:word[] n:number {
+    if(lt($n 1) fn({
+        error("n 必须是大于 0 的整数")
+    }))
+    i=0
+    char:word[]=[]
+    while(fn({lt($i $n)}) fn({
+        i=add($i 1)
+        char=join($char $w)
+    }))
+    return(unpack($char))
+})
+
+$util.autol=fn(text:word[] maxW:number=$WIDTH {
+    value:word[]=[]
+    i:=0
+    w:=0
+    while(fn({lt($i getLength($text))}) fn({
+        char=$text[$i]
+        $value[getLength($value)]=$char
+        w=add($w 1)
+        if(gt($w $maxW) fn({
+            $value[getLength($value)]=line()
+            $value[getLength($value)]=|
+            w=1
+        }))
+        i=add($i 1)
+    }))
+    return(unpack($value))
+})
+
+$util.center=fn(text:word[] width:number=$WIDTH {
+    if(eq(mod(getLength($text) 2) 0) fn({
+        idx=floor(div(getLength($text) 2))
+        text=join(slice($text 0 $idx) | slice($text $idx))
+    }))
+    if(gt(getLength($text) $width) fn({
+        error("文本长度大于宽度居中尼玛")
+    }))
+    value:word[]=[]
+    offset=floor(sub(div($width 2) div(getLength($text) 2)))
+    fori(0 $width 1 fn(i:number {
+        char:=$text[sub($i $offset)]
+        if($char
+            fn({$value[$i]=$char})
+            fn({$value[$i]=|})
+        )
+    }))
+    return($value)
+})
+
+$util.title=fn(t:word[] {
+    print("Title" $t)
+    return($util.center($t $WIDTH) line() $util.rep([ht] $WIDTH) line())
+})
+
+return($util)

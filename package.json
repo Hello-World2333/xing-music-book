@@ -1,0 +1,18 @@
+{
+    "name": "linyun-excl",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "build": "./scripts/build.sh",
+        "publish": "./scripts/publish.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "module",
+    "dependencies": {
+        "@linyun-host/excl": "^0.1.27",
+        "@linyun-host/xcl": "^0.1.0"
+    }
+}
