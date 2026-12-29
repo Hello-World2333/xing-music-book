@@ -9,12 +9,15 @@
 #define aroma ud(or(ol(shrink(ud(det ness spaced)) 1 tiny) 1 tiny) ness) // 芳香性
 #define weather oi(sky function)
 #define secret lr(dark message)
-#define facechange ud(face change)
+#define jail oi(place illegal more)
+// 科学
 #define scienceto lr(science to first)
 #define sciencefrom lr(science from first)
 // 标点
 #define : ou(symbol next)
 #define .. ou(symbol to)
+#define -< ou(symbol left)
+#define >- ou(symbol right)
 // AI
 #define deepseek big depth de explore de fish
 #define gpt talk create de before learn change de machine
@@ -34,6 +37,7 @@
 #define ahh lr(oi(mouth big tiny) wave)
 // 时间
 #define night lr(late ud(ht sun))
+#define weekday lr(1e1 loop)
 // 代词
 #define thiss lr(this this)
 #define he lr(this male eq)
@@ -48,6 +52,7 @@
 // 齐人
 #define langterran lr(language terran)
 #define eyewater ud(eye water eq)
+#define facechange ud(face change)
 // 计算机
 #define file ud(computer group)
 #define server lr(big computer)

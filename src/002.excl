@@ -6,6 +6,7 @@ names=require("lib/names.excl")
 $util.title([rain love])
 
 vanilla language : zhcn -
+translate this to xinglang de langterran : $names.linyun -
 story de creator : $names["Wonderful"] -
 demo sound de creator : $names["金大洲"] -
 sound de creator : $names["黄宣铭"] -
