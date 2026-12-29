@@ -1,10 +1,14 @@
 #include "global.excl"
 glyphs=require("glyphs.excl")
 
-names={
+names:Record<string word[]>={
     linyun=[forest de plants cloud]
+    gurantouw=$glyphs.render("gurantouw")
+    nidoriRTD=$glyphs.render("nidoriRTD")
     MIMI=$glyphs.render("MIMI")
+    r906=pack(unpack($glyphs.render("r-")) 2e3 4e2 3e1 3)
     teto=[repeat sound de Fe head]
+    miku=[start de music future]
     "金大洲"=[Au de big land]
     "黄宣铭"=[yellow de talk strong recall]
     "薛忠铭"=[grass de follower strong recall]

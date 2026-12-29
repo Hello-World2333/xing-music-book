@@ -69,6 +69,9 @@ $glyphs.glyphs={
     X=xx
     Y=ov(ud(ness | first) ud(| 1 second))
     Z=ov(eq ur)
+
+    "-"=ht
+    "="=ht2
 }
 
 $glyphs.render=fn(text:string {

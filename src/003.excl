@@ -9,7 +9,8 @@ vanilla language : jp de language -
 creator : $names.MIMI -
 say music de artist : $names.teto -
 translate this to cn de language de langterran : - .
-    $glyphs.render("gurantouw") -
+    $names.gurantouw -
+translate this to xinglang de langterran : $names.linyun -
 
 -
 

@@ -1,0 +1,59 @@
+#include "./lib/global.excl"
+util=require("lib/util.excl")
+glyphs=require("lib/glyphs.excl")
+names=require("lib/names.excl")
+
+SMTWTFSbttb:word[]=[
+    1e1 weekday .
+    1 weekday .
+    2 weekday .
+    3 weekday -
+    4 weekday .
+    5 weekday .
+    6 weekday -
+    loop move to start -
+]
+
+$util.title([circle de jail])
+
+vanilla language : jp de language -
+creator : $names.r906 -
+say music de artist : $names.miku -
+translate this to cn de language de langterran : - .
+    $names.nidoriRTD -
+translate this to xinglang de langterran : $names.linyun -
+
+-
+
+$SMTWTFSbttb
+$SMTWTFSbttb
+-
+forever see -
+see you -
+until you de all object end -
+no let person want . cannot do all ness . no have skill -
+see but talk no see . after goodbye -
+-< never think this event >- -
+forever no end de dislike . cannot talk . in this night -
+head painful from dislike -
+-< never think this event >- -
+-
+$util.rep([loop de 1e1 day -] 3)
+yes . enlarge near eq all person -
+$SMTWTFSbttb
+forever see -
+$SMTWTFSbttb
+see me -
+no let person want . cannot do all ness . no have skill -
+see but talk no see whether be bad -
+-< never think this event >- -
+forever no end de dislike . cannot talk . in this night -
+head painful cannot fly to disappear -
+you whether can no continue let me painful -
+no want you talk intrigue sentence to me -
+whether dislike . unknow -
+so me no talk honest sentence . unknow be unknow -
+touch dislike de color de artobject -
+let head mostlyequal soft earth big happy and big painful -
+do attack de hand in mirror de front -
+to that let person more big love de you
