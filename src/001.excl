@@ -51,5 +51,14 @@ me want bilibili de translate ness -
 but bilibili de video without message file -
 video be more small perfect square with different color de data -
 me cannot simple see this de message -
--
-this book write by excl
+$util.rep([ht] $WIDTH) -
+this book write by excl -
+this book de excl in github -
+$util.autol(
+    [
+        this de url be
+        unpack($glyphs.render("Hello-World")) 2 3 3 3 de
+        unpack($glyphs.render("xing-music-book"))
+    ]
+) -
+if you be langterran . welcome you help me translate thiss music
