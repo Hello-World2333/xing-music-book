@@ -7,6 +7,7 @@ names:Record<string word[]>={
     nidoriRTD=$glyphs.render("nidoriRTD")
     MIMI=$glyphs.render("MIMI")
     r906=pack(unpack($glyphs.render("r-")) 2e3 4e2 3e1 3)
+    luna=$glyphs.render("luna")
     teto=[repeat sound de Fe head]
     miku=[start de music future]
     "金大洲"=[Au de big land]
@@ -19,6 +20,7 @@ names:Record<string word[]>={
     "蔡志忠"=[grass de t(idea) follower]
     "杨大纬"=[tree de big dimension]
     Wonderful=[big good]
+    "张雪峰"=[shoot de snow mountain]
 }
 
 return($names)

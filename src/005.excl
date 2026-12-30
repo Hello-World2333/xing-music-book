@@ -1,0 +1,54 @@
+#include "./lib/global.excl"
+util=require("lib/util.excl")
+glyphs=require("lib/glyphs.excl")
+names=require("lib/names.excl")
+
+zxflswhjdn:word[]=[unpack($names["张雪峰"]) teacher . me forever remember you]
+
+$util.title([remember shoot teacher])
+
+vanilla language : zhcn -
+creator : $names.luna -
+say music de artist : ai -
+translate this to xinglang de langterran : $names.linyun -
+
+-
+
+$zxflswhjdn -
+1 sentence 1 sentence . pull me to fog de outside -
+$zxflswhjdn -
+plural that small age de sad . you replace me -
+you stand on teach de flatplane de up -
+repeat 2 talk difficult de exam -
+1 pen and 1 black hard paper - .
+    let me de scared change into bright -
+you de sentence mostlyequal hot soup while winter -
+no difficult understand . no intrigue . talk me win de road -
+that time me scared from future be big dt -
+you talk forbid scared . me big speed de move to front -
+$zxflswhjdn -
+1 sentence 1 sentence . pull me to fog de outside -
+$zxflswhjdn -
+plural that small age de sad . you replace me -
+pen de part move to head de up - .
+    mostlyequal snow and no create sound -
+you happy de talk future be more big dt . forbid think self - .
+    be xing3 -
+big amount de night me touch 1 page after me move to home -
+me move you talk de all sentence to me de heart de inside -
+after wind to thisplace . me learn for no defend and hide -
+$zxflswhjdn -
+1 sentence 1 sentence . pull me to fog de outside -
+$zxflswhjdn -
+plural that small age de sad . you replace me -
+if have 1 day . me move more big distance -
+me forever remember that classroom de light -
+remember you attack artobject talk forbid scared from difficult -
+talk this road have person move to endpoint -
+$zxflswhjdn -
+1 sentence 1 sentence . pull me to fog de outside -
+$zxflswhjdn -
+me forever move to front while ignore more big wind -
+$zxflswhjdn -
+you give me de science . me forever locate this - .
+    to me de heart
