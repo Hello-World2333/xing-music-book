@@ -4,7 +4,7 @@
     "description": "",
     "main": "index.js",
     "scripts": {
-        "build": "./scripts/build.sh",
+        "build": "./scripts/build.js",
         "publish": "./scripts/publish.js"
     },
     "keywords": [],
