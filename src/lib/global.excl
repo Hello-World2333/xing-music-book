@@ -9,9 +9,15 @@
 #define aroma ud(or(ol(shrink(ud(det ness spaced)) 1 tiny) 1 tiny) ness) // 芳香性
 #define secret lr(dark message)
 #define jail oi(place illegal more)
+#define makeappointment ud(people enwind)
+#define appointment ud(ud(people enwind) ness)
 #define shoot ud(oi(sky weapon less) hand)
 #define pen circle pillar for write
 #define xing3 ud(person ht3)
+#define crazy lr(head typhoon) 
+#define musical lr(lr(do wave) art)
+#define island ud(small land)
+#define copy lr(lr(change alive eq) do)
 // 天气
 #define fog lr(big steam)
 #define weather oi(sky function)
