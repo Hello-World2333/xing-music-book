@@ -7,9 +7,18 @@
 #define jio lr(do fb(reverse))
 #define breath ud(nose action)
 #define aroma ud(or(ol(shrink(ud(det ness spaced)) 1 tiny) 1 tiny) ness) // 芳香性
-#define weather oi(sky function)
 #define secret lr(dark message)
 #define jail oi(place illegal more)
+#define shoot ud(oi(sky weapon less) hand)
+#define pen circle pillar for write
+#define xing3 ud(person ht3)
+// 天气
+#define fog lr(big steam)
+#define weather oi(sky function)
+#define spring lr(warm timeperiod)
+#define summer lr(hot timeperiod)
+#define autumn lr(weed timeperiod)
+#define winter lr(cold timeperiod)
 // 科学
 #define scienceto lr(science to first)
 #define sciencefrom lr(science from first)
@@ -46,6 +55,7 @@
 #define she lr(this female eq)
 #define hev lr(this virgin eq)
 #define that flr(this)
+#define thisplace lr(this place)
 // 物品
 #define artobject lr(art object)
 // 卡牌
