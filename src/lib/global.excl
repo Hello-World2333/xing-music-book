@@ -18,6 +18,7 @@
 #define musical lr(lr(do wave) art)
 #define island ud(small land)
 #define copy lr(lr(change alive eq) do)
+#define flower lr(small tree)
 // 天气
 #define fog lr(big steam)
 #define weather oi(sky function)
@@ -71,6 +72,7 @@
 #define langterran lr(language terran)
 #define eyewater ud(eye water eq)
 #define facechange ud(face change)
+#define moon oi(sky 0)
 // 计算机
 #define file ud(computer group)
 #define server lr(big computer)
