@@ -24,6 +24,7 @@
 #define lightitem lr(light item tight)
 #define bigmass lr(big mass eq)
 #define smallmass lr(small mass eq)
+#define exquisite ud(de lr(small tree)) // 精致的
 // 天气
 #define fog lr(big steam)
 #define weather oi(sky function)
@@ -62,6 +63,8 @@
 // 时间
 #define night lr(late ud(ht sun))
 #define weekday lr(1e1 loop)
+#define noon ud(bright sky)
+#define morning lr(early ud(bright sky) eq)
 // 代词
 #define thiss lr(this this)
 #define he lr(this male eq)
