@@ -18,6 +18,12 @@
 #define musical lr(lr(do wave) art)
 #define island ud(small land)
 #define copy lr(lr(change alive eq) do)
+#define flower lr(small tree)
+#define blackmagic lr(ud(ud(hand god) ness) bad)
+#define centipede lr(ud(ht big) insect) // 蜈蚣
+#define lightitem lr(light item tight)
+#define bigmass lr(big mass eq)
+#define smallmass lr(small mass eq)
 // 天气
 #define fog lr(big steam)
 #define weather oi(sky function)
@@ -52,6 +58,7 @@
 #define music lr(lr(shake wave) art)
 #define musictool lr(sound item)
 #define ahh lr(oi(mouth big tiny) wave)
+#define ear over(head over(symbol flr(symbol)))
 // 时间
 #define night lr(late ud(ht sun))
 #define weekday lr(1e1 loop)
@@ -71,6 +78,10 @@
 #define langterran lr(language terran)
 #define eyewater ud(eye water eq)
 #define facechange ud(face change)
+#define moon oi(sky 0)
+#define hair ud(de head tight)
+#define cry lr(do ud(eye water eq))
+#define mouthhand lr(mouth hand)
 // 计算机
 #define file ud(computer group)
 #define server lr(big computer)

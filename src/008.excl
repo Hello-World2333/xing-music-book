@@ -1,0 +1,93 @@
+#include "./lib/global.excl"
+util=require("lib/util.excl")
+glyphs=require("lib/glyphs.excl")
+names=require("lib/names.excl")
+
+// 其实这里的"匙"应该是汤匙的意思，但是没人造勺子的字pwp
+$util.title([key de blackmagic])
+
+vanilla language : jp de language -
+creator : $names.r906 -
+say music de artist : $names.miku -
+translate this to zhcn de langterran : - .
+    $names.gurantouw - // 怎么又是你
+translate this to xinglang de langterran : $names.linyun -
+
+-
+
+stand in nocenter coralreef -
+home in sea de nocenter land -
+black bird create sound . mostlyequal happy but benot happy -
+mostlyequal happy but benot happy -
+-
+end de start . now start -
+-
+do many difficult de event . move to thisplace while ending -
+me happy -
+-
+uncertain happy -
+-
+if you destroy 1 glass circle pillar with space for fill liquidness -
+then give you 1 blackmagic -
+-
+forbid destroy this all object -
+have red hair de you -
+moon de shadow in you de hand -
+hand and jio cannot reverse control -
+sound from fog . listen cry de sound -
+sea de wave reverse destroy -
+prevent 2 ear -
+hope you have good dream while now night -
+-
+ahh . big beautiful -
+-
+that mouthhand cannot reverse control -
+that 2 jio cannot move -
+2 hand cannot touch other -
+cry de sound from trash de crate -
+centipede on lightitem de up -
+who on thisplace -
+no want person talk to me -
+no want thiss enlarge near me -
+$util.rep([no want] 5) -
+-
+on 0 person in home -
+you talk me with small sound -
+want me move to second de intrigue place in this home -
+ahh . no lucky -
+no must key -
+-
+shake push do open bigmass gate -
+me cannot leave . because you talk me with small sound while before -
+-
+me see many person rotate head to see up -
+-
+that reverse erase de all object -
+disappear from thisplace while after -
+-
+you must leave thisplace -
+-
+no want erase this all object -
+this full de blackmagic -
+want you see but talk no see -
+ignore hand and jio cannot reverse control -
+-
+no want erase this all object -
+no want destroy that dream -
+prevent you de ear -
+-
+lucky . you no wake -
+that black bird change into dead while before -
+big speed de rotate head to back -
+see 1 person -
+but me must see you -
+-
+cannot control de hand . rotate to reply ness de position -
+ahh . me understand -
+me now move for see you -
+with small de blackmagic -
+-
+ahh ahh $util.rep([ahh - no want erase this all object -] 3)
+-
+you do for let me wake mostlyequal normal -
+ahh . big beautiful

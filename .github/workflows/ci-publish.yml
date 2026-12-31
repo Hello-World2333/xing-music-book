@@ -23,7 +23,7 @@ jobs:
 
             - name: Build
               id: build
-              run: ./scripts/build.sh
+              run: ./scripts/build.js
 
             - name: Publish
               if: github.ref == 'refs/heads/main'

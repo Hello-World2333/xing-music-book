@@ -8,6 +8,7 @@ names:Record<string word[]>={
     "-Sirres-"=$glyphs.render("-Sirres-")
     MIMI=$glyphs.render("MIMI")
     iyowa=[stomach weak]
+    regu=$glyphs.render("REGU")
     r906=pack(unpack($glyphs.render("r-")) 2e3 4e2 3e1 3)
     luna=$glyphs.render("luna")
     teto=[repeat sound de Fe head]
