@@ -36,6 +36,7 @@
 #define summer lr(hot timeperiod)
 #define autumn lr(weed timeperiod)
 #define winter lr(cold timeperiod)
+#define mirage oi(sky inexist) // 海市蜃楼
 // 科学
 #define scienceto lr(science to first)
 #define sciencefrom lr(science from first)
