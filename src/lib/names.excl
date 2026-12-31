@@ -10,6 +10,7 @@ names:Record<string word[]>={
     MIMI=$glyphs.render("MIMI")
     iyowa=[stomach weak]
     harumakigohan=[spring whirlpool de food]
+    "10YTX"=[1 0 unpack($glyphs.render("YTX"))]
     regu=$glyphs.render("REGU")
     r906=pack(unpack($glyphs.render("r-")) 2e3 4e2 3e1 3)
     luna=$glyphs.render("luna")
@@ -26,6 +27,7 @@ names:Record<string word[]>={
     "杨大纬"=[tree de big dimension]
     Wonderful=[big good]
     "张雪峰"=[shoot de snow mountain]
+    JamiePaige=[follower de page]
 }
 
 return($names)
