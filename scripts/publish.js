@@ -132,9 +132,9 @@ const newData = {
     tags: bookDataRaw.draft.tags,
     chapters: fileDatas.map((data) => {
         const re =
-            /\|\s*\|\s*\|\s*\|\s*\|\s*(.+?)\s*\|\s*\|\s*\|\s*\|\s*\|\s*line\(\)/;
+            /(\|\s*)*(.+?)\s*(\|\s*)*line\(\)/;
         return {
-            title: data.match(re)[1].trim(),
+            title: data.match(re)[2].trim(),
             body: data,
         };
     }),
