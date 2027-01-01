@@ -8,6 +8,7 @@ names:Record<string word[]>={
     "-Sirres-"=$glyphs.render("-Sirres-")
     "色授魂与月"=[color give soul and moon]
     MIMI=$glyphs.render("MIMI")
+    john=$glyphs.render("john")
     iyowa=[stomach weak]
     harumakigohan=[spring whirlpool de food]
     "10YTX"=[1 0 unpack($glyphs.render("YTX"))]
@@ -30,6 +31,7 @@ names:Record<string word[]>={
     JamiePaige=[follower de page]
     "宮本浩次"=[vanilla church de bigarea th]
     "keaki咕咕"=[unpack($glyphs.render("keaki")) lazy]
+    "绛岛"=[spike island] // 暂且这么翻吧
 }
 
 return($names)

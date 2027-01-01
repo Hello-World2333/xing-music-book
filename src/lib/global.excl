@@ -7,6 +7,7 @@
 #define jio lr(do fb(reverse))
 #define breath ud(nose action)
 #define aroma ud(or(ol(shrink(ud(det ness spaced)) 1 tiny) 1 tiny) ness) // 芳香性
+#define aromade ud(de or(ol(shrink(ud(det ness spaced)) 1 tiny) 1 tiny)) // 芳香性的
 #define secret lr(dark message)
 #define jail oi(place illegal more)
 #define makeappointment ud(people enwind)
@@ -31,6 +32,12 @@
 #define knot over(over(de ness) ud(xx xx tight))
 #define lazy oi(no move more)
 #define bigarea lr(big area eq)
+#define ghost lr(deadfish soul)
+#define call ud(name hand)
+#define yespenalty oi(yes penalty more)
+#define drink ud(soup small)
+#define carbonated C acid
+#define rot lr(late deadfish)
 // 天气
 #define fog lr(big steam)
 #define weather oi(sky function)
