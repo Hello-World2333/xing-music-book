@@ -38,6 +38,7 @@
 #define drink ud(soup small)
 #define carbonated C acid
 #define rot lr(late deadfish)
+#define divination ud(eye shell) // 占卜
 // 天气
 #define fog lr(big steam)
 #define weather oi(sky function)

@@ -1,0 +1,57 @@
+#include "./lib/global.excl"
+util=require("lib/util.excl")
+glyphs=require("lib/glyphs.excl")
+names=require("lib/names.excl")
+
+$util.title([want listen you say moon be beautiful])
+
+vanilla language : jp de language -
+creator : $names["柿崎ユウタ"] -
+say music de artist : $names.miku -
+translate this to zhcn de langterran : - .
+    $names["Res_Ty"] -
+translate this to xinglang de langterran : $names.linyun -
+
+-
+
+big amount sad and difficult understand de emotion . this let person dislike -
+you that full sad de word game -
+you talk de all emotion de back be me -
+you whether want play flower de divination -
+like ? . dislike ? . like ? . dislike ? -
+if divination for you de idea . me de reply ness always -
+    . dislike . dislike . but love you . love symbol -
+want listen you say moon be beautiful -
+want forever be you de eye de direction de single person -
+but that -< moon be beautiful >- always no say to me -
+so me want now 1 night -
+want listen you say moon be beautiful -
+want you reverse me support . small sound de say in me de -
+    . ear de near place-
+but that -< moon be beautiful >- always no say to me -
+so me want now 1 night -
+dream reverse me have de love de dream ness -
+this whether be you think de most love in you de heart -
+same color . but cannot connect -
+if no say love . then this be inexist -
+-< mostlyequal open 1 flower in that moon night >- -
+see you write de poem in faraway place -
+always enlarge word amount -
+mostlyequal me -
+let we play flower de divination -
+like ? . dislike ? . like ? . dislike ? -
+if divination for you de idea . me de reply ness always -
+    . dislike . dislike . but love you . love symbol -
+
+$util.rep([
+    want listen you say moon be beautiful -
+    want forever be you de eye de direction de single person -
+    but that -< moon be beautiful >- always no say to me -
+    so me want now 1 night -
+    want listen you say moon be beautiful -
+    want you reverse me support . small sound de say in me de -
+        . ear de near place-
+    but that -< moon be beautiful >- always no say to me -
+    so me want now 1 night -
+] 2)
+you whether can try love me
