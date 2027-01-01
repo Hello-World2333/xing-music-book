@@ -72,6 +72,7 @@ $glyphs.glyphs={
 
     "-"=ht
     "="=ht2
+    "_"=ud(| ht)
 }
 
 $glyphs.render=fn(text:string {
