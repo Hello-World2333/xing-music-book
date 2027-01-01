@@ -27,7 +27,7 @@ const promises = files.map((f) => new Promise((reslove, reject) => {
 
     let errBuf = ""
 
-    const child = spawn("npx", ["excl", "compile", inFile, "-o", outFile])
+    const child = spawn("node", ["node_modules/@linyun-host/excl/bin/excl.mjs", "compile", inFile, "-o", outFile])
     console.log(pg(), tag, "开始编译")
     child.stdout.on("data", (data) => {
         console.log(pg(), tag, "[stdout]", String(data).trim())
@@ -41,7 +41,7 @@ const promises = files.map((f) => new Promise((reslove, reject) => {
         if (!signal && code == 0) {
             console.log(pg(), tag, "编译成功")
             let testErrBuf = ""
-            const child = spawn("npx", ["xcl", "check", outFile])
+            const child = spawn("node", ["node_modules/@linyun-host/xcl/bin/xcl.mjs", "check", outFile])
             console.log(pg(), tag, "开始测试")
             child.stdout.on("data", (data) => {
                 console.log(pg(), tag, "[stdout]", String(data).trim())
@@ -56,11 +56,13 @@ const promises = files.map((f) => new Promise((reslove, reject) => {
                     console.log(pg(), tag, "编译和测试成功")
                     reslove("编译和测试成功")
                 } else {
+                    console.log(pg(), tag, "测试失败")
                     reject(`测试失败: code=${code ?? "?"}, signal=${signal ?? "NONE"}, stderr=${testErrBuf}`)
                 }
             })
         } else {
             crt++
+            console.log(pg(), tag, "编译失败")
             reject(`编译失败: code=${code ?? "?"}, signal=${signal ?? "NONE"}, stderr=${errBuf}`)
         }
     })
