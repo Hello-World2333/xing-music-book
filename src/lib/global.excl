@@ -39,6 +39,7 @@
 #define carbonated C acid
 #define rot lr(late deadfish)
 #define divination ud(eye shell) // 占卜
+#define diffperson lr(different person)
 // 天气
 #define fog lr(big steam)
 #define weather oi(sky function)

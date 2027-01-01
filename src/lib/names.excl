@@ -8,6 +8,7 @@ names:Record<string word[]>={
     "-Sirres-"=$glyphs.render("-Sirres-")
     "色授魂与月"=[color give soul and moon]
     "Res_Ty"=$glyphs.render("Res_Ty")
+    "闇弱ANRUO"=[ahh weak unpack($glyphs.render("ANRUO"))]
     MIMI=$glyphs.render("MIMI")
     john=$glyphs.render("john")
     "柿崎ユウタ"=[orange fruit de unpack($glyphs.render("Yuuta"))]
