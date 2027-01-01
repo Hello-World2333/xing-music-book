@@ -28,6 +28,8 @@ names:Record<string word[]>={
     Wonderful=[big good]
     "张雪峰"=[shoot de snow mountain]
     JamiePaige=[follower de page]
+    "宮本浩次"=[vanilla church de bigarea th]
+    "keaki咕咕"=[unpack($glyphs.render("keaki")) lazy]
 }
 
 return($names)

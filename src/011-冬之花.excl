@@ -5,12 +5,11 @@ names=require("lib/names.excl")
 
 $util.title([winter de flower])
 
-vanilla language : uk - .
-    de language -
-creator : $names.JamiePaige -
-say music de artist : $names.teto -
+vanilla language : jp de language -
+creator : $names["宮本浩次"] -
+say music de artist : $names["宮本浩次"] -
 translate this to zhcn de langterran : - .
-    $names["10YTX"] -
+    $names["keaki咕咕"] -
 translate this to xinglang de langterran : $names.linyun -
 
 -
